@@ -1,6 +1,6 @@
 {
   "initialized_at": "2026-11-01T07:58:47Z",
-  "last_changed_at": "2026-11-06T23:12:52Z",
+  "last_changed_at": "2026-11-08T15:16:37Z",
   "repositories": {
     "1006251566": {
       "analysis_status": "baseline",
@@ -485,7 +485,7 @@
     "226096934": {
       "analysis_status": "baseline",
       "archived": false,
-      "description": "一款真正的 AI 报表诞生了！JimuChatBI —— 首款免费开源对话式智能数据分析产品（Chat2BI）。  一句话生成报表和数据大屏，支持对话式 AI 修改优化；类 Excel 在线报表设计，兼容国产信创数据源。  对着 AI 说句话，报表就出来了——表格、图表、分组汇总自动生成，复杂报表场景轻松应对。想做数据大屏？同样一句话搞定，让数据分析进入 AI 时代。",
+      "description": "积木报表：免费开源的一站式数据分析平台，涵盖报表、大屏、BI 仪表盘与 Chat2BI 智能问数。一句话生成报表和数据大屏，支持对话式 AI 修改优化，类 Excel 在线设计，兼容国产信创数据源。",
       "first_seen_at": "2026-11-01T07:58:47Z",
       "full_name": "jeecgboot/jimureport",
       "language": "Java",
