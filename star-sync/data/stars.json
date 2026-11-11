@@ -1,6 +1,6 @@
 {
   "initialized_at": "2026-11-01T07:58:47Z",
-  "last_changed_at": "2026-11-08T15:16:37Z",
+  "last_changed_at": "2026-11-11T15:16:56Z",
   "repositories": {
     "1006251566": {
       "analysis_status": "baseline",
@@ -485,7 +485,7 @@
     "226096934": {
       "analysis_status": "baseline",
       "archived": false,
-      "description": "积木报表：免费开源的一站式数据分析平台，涵盖报表、大屏、BI 仪表盘与 Chat2BI 智能问数。一句话生成报表和数据大屏，支持对话式 AI 修改优化，类 Excel 在线设计，兼容国产信创数据源。",
+      "description": "积木报表：免费开源的报表与 BI 工具，可视化报表设计、数据大屏、仪表盘、打印设计、数据填报一站搞定；AI 一句话生成报表和大屏，Chat2BI 智能问数，类 Excel 在线设计，兼容国产信创数据源，是帆软、润乾报表的免费替代。",
       "first_seen_at": "2026-11-01T07:58:47Z",
       "full_name": "jeecgboot/jimureport",
       "language": "Java",
@@ -505,6 +505,18 @@
       "repo_id": 229856970,
       "starred_at": "2024-07-10T08:52:20Z",
       "url": "https://github.com/ta867070117/video-analyse"
+    },
+    "233472199": {
+      "analysis_status": "pending",
+      "archived": false,
+      "description": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
+      "first_seen_at": "2026-11-11T15:16:56Z",
+      "full_name": "massgravel/Microsoft-Activation-Scripts",
+      "language": "Batchfile",
+      "notes": "",
+      "repo_id": 233472199,
+      "starred_at": "2026-11-11T11:20:09Z",
+      "url": "https://github.com/massgravel/Microsoft-Activation-Scripts"
     },
     "2359761": {
       "analysis_status": "baseline",

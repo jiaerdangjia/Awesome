@@ -2,13 +2,15 @@
 
 账号：`jiaerdangjia`。本文件自动生成，请勿手工编辑。
 
-首次基线：2026-11-01T07:58:47Z；最近内容变化：2026-11-08T15:16:37Z（UTC）。
+首次基线：2026-11-01T07:58:47Z；最近内容变化：2026-11-11T15:16:56Z（UTC）。
 最近成功检查时间以 Actions 运行记录为准；无变化时不制造提交。
 
-累计登记 176 个仓库；历史基线 176；待分析 0；已分析 0；忽略 0。
+累计登记 177 个仓库；历史基线 176；待分析 1；已分析 0；忽略 0。
 
 历史基线不等于已分析。取消收藏不删除已有记录，也不会自动取消待分析任务。
 
-当前没有新增待分析项目。首次同步只建立历史基线，不批量派发旧收藏。
+| 仓库 | 收藏时间（UTC） | 语言 | 归档 | 简介 |
+| --- | --- | --- | --- | --- |
+| [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 2026-11-11T11:20:09Z | Batchfile | 否 | Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting. |
 
 [使用说明](README.md) · [机器可读待分析清单](data/pending.json) · [完整历史与分析状态](data/stars.json)

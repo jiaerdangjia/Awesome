@@ -1,6 +1,19 @@
 {
-  "items": [],
-  "last_changed_at": "2026-11-08T15:16:37Z",
+  "items": [
+    {
+      "analysis_status": "pending",
+      "archived": false,
+      "description": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
+      "first_seen_at": "2026-11-11T15:16:56Z",
+      "full_name": "massgravel/Microsoft-Activation-Scripts",
+      "language": "Batchfile",
+      "notes": "",
+      "repo_id": 233472199,
+      "starred_at": "2026-11-11T11:20:09Z",
+      "url": "https://github.com/massgravel/Microsoft-Activation-Scripts"
+    }
+  ],
+  "last_changed_at": "2026-11-11T15:16:56Z",
   "schema_version": 1,
   "username": "jiaerdangjia"
 }
