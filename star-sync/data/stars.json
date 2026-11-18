@@ -1,6 +1,6 @@
 {
   "initialized_at": "2026-11-01T07:58:47Z",
-  "last_changed_at": "2026-11-11T15:16:56Z",
+  "last_changed_at": "2026-11-18T21:59:59Z",
   "repositories": {
     "1006251566": {
       "analysis_status": "baseline",
@@ -1292,7 +1292,7 @@
       "description": "A free weekly newsletter featuring noteworthy articles, tutorials, open-source projects, podcasts, videos, trending topics, and more.Python 潮流周刊，分享文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。",
       "first_seen_at": "2026-11-01T07:58:47Z",
       "full_name": "chinesehuazhou/python-weekly",
-      "language": "TypeScript",
+      "language": "",
       "notes": "",
       "repo_id": 640193282,
       "starred_at": "2023-12-21T10:10:25Z",
