@@ -1,6 +1,6 @@
 {
   "initialized_at": "2026-11-01T07:58:47Z",
-  "last_changed_at": "2026-11-18T21:59:59Z",
+  "last_changed_at": "2026-11-23T12:55:09Z",
   "repositories": {
     "1006251566": {
       "analysis_status": "baseline",
@@ -2093,7 +2093,7 @@
     "92807616": {
       "analysis_status": "baseline",
       "archived": false,
-      "description": "韩先凯的人生进阶指南 AI时代 中英双语终身学习指南：AI、学习 、创业、财富、爱情与人生",
+      "description": "人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI",
       "first_seen_at": "2026-11-01T07:58:47Z",
       "full_name": "byoungd/up",
       "language": "JavaScript",
