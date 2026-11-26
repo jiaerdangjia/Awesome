@@ -3,6 +3,18 @@
     {
       "analysis_status": "pending",
       "archived": false,
+      "description": "Orchestrate multiple coding agents from desktop and mobile",
+      "first_seen_at": "2026-11-26T09:35:28Z",
+      "full_name": "getpaseo/paseo",
+      "language": "TypeScript",
+      "notes": "",
+      "repo_id": 1075381375,
+      "starred_at": "2026-11-26T06:13:59Z",
+      "url": "https://github.com/getpaseo/paseo"
+    },
+    {
+      "analysis_status": "pending",
+      "archived": false,
       "description": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
       "first_seen_at": "2026-11-11T15:16:56Z",
       "full_name": "massgravel/Microsoft-Activation-Scripts",
@@ -13,7 +25,7 @@
       "url": "https://github.com/massgravel/Microsoft-Activation-Scripts"
     }
   ],
-  "last_changed_at": "2026-11-23T12:55:09Z",
+  "last_changed_at": "2026-11-26T09:35:28Z",
   "schema_version": 1,
   "username": "jiaerdangjia"
 }

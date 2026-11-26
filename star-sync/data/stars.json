@@ -1,6 +1,6 @@
 {
   "initialized_at": "2026-11-01T07:58:47Z",
-  "last_changed_at": "2026-11-23T12:55:09Z",
+  "last_changed_at": "2026-11-26T09:35:28Z",
   "repositories": {
     "1006251566": {
       "analysis_status": "baseline",
@@ -25,6 +25,18 @@
       "repo_id": 1061953414,
       "starred_at": "2026-05-29T08:34:51Z",
       "url": "https://github.com/anthropics/skills"
+    },
+    "1075381375": {
+      "analysis_status": "pending",
+      "archived": false,
+      "description": "Orchestrate multiple coding agents from desktop and mobile",
+      "first_seen_at": "2026-11-26T09:35:28Z",
+      "full_name": "getpaseo/paseo",
+      "language": "TypeScript",
+      "notes": "",
+      "repo_id": 1075381375,
+      "starred_at": "2026-11-26T06:13:59Z",
+      "url": "https://github.com/getpaseo/paseo"
     },
     "1084853233": {
       "analysis_status": "baseline",
