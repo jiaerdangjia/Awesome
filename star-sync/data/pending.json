@@ -3,6 +3,18 @@
     {
       "analysis_status": "pending",
       "archived": false,
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "first_seen_at": "2026-11-30T11:42:12Z",
+      "full_name": "sol1560/Captae",
+      "language": "Rust",
+      "notes": "",
+      "repo_id": 1473475459,
+      "starred_at": "2026-11-30T06:52:13Z",
+      "url": "https://github.com/sol1560/Captae"
+    },
+    {
+      "analysis_status": "pending",
+      "archived": false,
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "first_seen_at": "2026-11-26T09:35:28Z",
       "full_name": "getpaseo/paseo",
@@ -25,7 +37,7 @@
       "url": "https://github.com/massgravel/Microsoft-Activation-Scripts"
     }
   ],
-  "last_changed_at": "2026-11-26T09:35:28Z",
+  "last_changed_at": "2026-11-30T11:42:12Z",
   "schema_version": 1,
   "username": "jiaerdangjia"
 }

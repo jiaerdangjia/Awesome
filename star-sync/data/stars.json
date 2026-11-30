@@ -1,6 +1,6 @@
 {
   "initialized_at": "2026-11-01T07:58:47Z",
-  "last_changed_at": "2026-11-26T09:35:28Z",
+  "last_changed_at": "2026-11-30T11:42:12Z",
   "repositories": {
     "1006251566": {
       "analysis_status": "baseline",
@@ -277,6 +277,18 @@
       "repo_id": 14614344,
       "starred_at": "2024-04-16T06:30:55Z",
       "url": "https://github.com/Swordfish90/cool-retro-term"
+    },
+    "1473475459": {
+      "analysis_status": "pending",
+      "archived": false,
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "first_seen_at": "2026-11-30T11:42:12Z",
+      "full_name": "sol1560/Captae",
+      "language": "Rust",
+      "notes": "",
+      "repo_id": 1473475459,
+      "starred_at": "2026-11-30T06:52:13Z",
+      "url": "https://github.com/sol1560/Captae"
     },
     "15362532": {
       "analysis_status": "baseline",
