@@ -1,6 +1,6 @@
 {
   "initialized_at": "2026-11-01T07:58:47Z",
-  "last_changed_at": "2026-12-12T19:50:08Z",
+  "last_changed_at": "2026-12-13T08:38:56Z",
   "repositories": {
     "1006251566": {
       "analysis_status": "baseline",
@@ -41,14 +41,14 @@
     "1084853233": {
       "analysis_status": "baseline",
       "archived": false,
-      "description": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+      "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
       "first_seen_at": "2026-11-01T07:58:47Z",
-      "full_name": "VoltAgent/awesome-agent-skills",
+      "full_name": "VoltAgent/claude-code-skills",
       "language": "",
       "notes": "",
       "repo_id": 1084853233,
       "starred_at": "2026-06-03T14:03:44Z",
-      "url": "https://github.com/VoltAgent/awesome-agent-skills"
+      "url": "https://github.com/VoltAgent/claude-code-skills"
     },
     "10980048": {
       "analysis_status": "baseline",
@@ -2117,7 +2117,7 @@
     "92807616": {
       "analysis_status": "baseline",
       "archived": false,
-      "description": "人生指南 人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI",
+      "description": "中英双语终身学习指南：英语学习、AI 协作、真实项目与成长证据。",
       "first_seen_at": "2026-11-01T07:58:47Z",
       "full_name": "byoungd/up",
       "language": "JavaScript",
