@@ -1,6 +1,6 @@
 {
   "initialized_at": "2026-11-01T07:58:47Z",
-  "last_changed_at": "2026-12-17T05:57:57Z",
+  "last_changed_at": "2026-12-17T13:14:38Z",
   "repositories": {
     "1006251566": {
       "analysis_status": "baseline",
@@ -848,7 +848,7 @@
       "description": "A quick capture plugin for Obsidian, all data from your notes.",
       "first_seen_at": "2026-11-01T07:58:47Z",
       "full_name": "Quorafind/Obsidian-Thino",
-      "language": "",
+      "language": "CSS",
       "notes": "",
       "repo_id": 441027750,
       "starred_at": "2024-04-23T06:09:30Z",
@@ -2117,7 +2117,7 @@
     "92807616": {
       "analysis_status": "baseline",
       "archived": false,
-      "description": "中英双语终身学习指南：英语学习、AI 协作、真实项目与成长证据。",
+      "description": "人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。",
       "first_seen_at": "2026-11-01T07:58:47Z",
       "full_name": "byoungd/up",
       "language": "JavaScript",
