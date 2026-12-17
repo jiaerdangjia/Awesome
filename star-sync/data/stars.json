@@ -1,6 +1,6 @@
 {
   "initialized_at": "2026-11-01T07:58:47Z",
-  "last_changed_at": "2026-12-13T08:38:56Z",
+  "last_changed_at": "2026-12-17T05:57:57Z",
   "repositories": {
     "1006251566": {
       "analysis_status": "baseline",
@@ -149,7 +149,7 @@
     "126655351": {
       "analysis_status": "baseline",
       "archived": false,
-      "description": "東風破 /plum/: Rime configuration manager and input schema repository",
+      "description": "東風破 /plum/: Rime 輸入法配方名錄 | Rime recipe catalog",
       "first_seen_at": "2026-11-01T07:58:47Z",
       "full_name": "rime/plum",
       "language": "Shell",
