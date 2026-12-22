@@ -1,6 +1,6 @@
 {
   "initialized_at": "2026-11-01T07:58:47Z",
-  "last_changed_at": "2026-12-17T13:14:38Z",
+  "last_changed_at": "2026-12-22T01:29:40Z",
   "repositories": {
     "1006251566": {
       "analysis_status": "baseline",
@@ -1493,7 +1493,7 @@
     "678526156": {
       "analysis_status": "baseline",
       "archived": false,
-      "description": "A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor.",
+      "description": "The reactive Python notebook: compute interactively with agents, execute as a script, share as an app, and version with Git. ",
       "first_seen_at": "2026-11-01T07:58:47Z",
       "full_name": "marimo-team/marimo",
       "language": "Python",
