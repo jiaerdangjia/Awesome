@@ -1,6 +1,6 @@
 {
   "initialized_at": "2026-11-01T07:58:47Z",
-  "last_changed_at": "2026-12-24T18:49:22Z",
+  "last_changed_at": "2026-12-25T13:55:29Z",
   "repositories": {
     "1006251566": {
       "analysis_status": "baseline",
@@ -509,7 +509,7 @@
     "226096934": {
       "analysis_status": "baseline",
       "archived": false,
-      "description": "积木报表：免费开源的报表与 BI 工具，可视化报表设计、数据大屏、仪表盘、打印设计、数据填报一站搞定；AI 一句话生成报表和大屏，Chat2BI 智能问数，类 Excel 在线设计，兼容国产信创数据源，是帆软、润乾报表的免费替代。",
+      "description": "Free, open-source reporting & BI tool. Excel-like online report designer, dashboards, big screens, pixel-perfect printing and data entry. Generate reports with AI in one sentence, ask your data with Chat2BI. A free alternative to FineReport. 积木报表：免费开源的报表与 BI 工具，AI 一句话生成报表和大屏。",
       "first_seen_at": "2026-11-01T07:58:47Z",
       "full_name": "jeecgboot/jimureport",
       "language": "Java",
