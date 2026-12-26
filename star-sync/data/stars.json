@@ -1,6 +1,6 @@
 {
   "initialized_at": "2026-11-01T07:58:47Z",
-  "last_changed_at": "2026-12-25T13:55:29Z",
+  "last_changed_at": "2026-12-26T13:14:23Z",
   "repositories": {
     "1006251566": {
       "analysis_status": "baseline",
@@ -2108,7 +2108,7 @@
       "description": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.",
       "first_seen_at": "2026-11-01T07:58:47Z",
       "full_name": "ashishpatel26/500-AI-Agents-Projects",
-      "language": "Python",
+      "language": "JavaScript",
       "notes": "",
       "repo_id": 906251482,
       "starred_at": "2026-07-11T08:05:49Z",
