@@ -1,6 +1,6 @@
 {
   "initialized_at": "2026-11-01T07:58:47Z",
-  "last_changed_at": "2026-12-26T13:14:23Z",
+  "last_changed_at": "2026-12-30T00:44:53Z",
   "repositories": {
     "1006251566": {
       "analysis_status": "baseline",
@@ -329,7 +329,7 @@
     "16063480": {
       "analysis_status": "baseline",
       "archived": false,
-      "description": "Google Chrome extension for zooming images on mouse hover",
+      "description": "Browser extension for Chrome, Firefox, and Edge to zoom images and videos on mouse hover",
       "first_seen_at": "2026-11-01T07:58:47Z",
       "full_name": "extesy/hoverzoom",
       "language": "JavaScript",
