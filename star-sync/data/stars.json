@@ -1,6 +1,6 @@
 {
   "initialized_at": "2026-11-01T07:58:47Z",
-  "last_changed_at": "2026-12-31T18:50:01Z",
+  "last_changed_at": "2027-01-01T00:43:50Z",
   "repositories": {
     "1006251566": {
       "analysis_status": "baseline",
@@ -76,7 +76,7 @@
     },
     "1103643573": {
       "analysis_status": "baseline",
-      "archived": false,
+      "archived": true,
       "description": "Skills Catalog for Codex",
       "first_seen_at": "2026-11-01T07:58:47Z",
       "full_name": "openai/skills",
